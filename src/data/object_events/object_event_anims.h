@@ -787,28 +787,52 @@ static const union AnimCmd sAnim_VSSeekerBike[] = {
     ANIMCMD_END,
 };
 
+static const union AnimCmd sAnim_AltFaceSouth[] =
+{
+    ANIMCMD_FRAME(0, 32),
+    ANIMCMD_JUMP(0)
+};
+
+static const union AnimCmd sAnim_AltFaceNorth[] =
+{
+    ANIMCMD_FRAME(2, 32),
+    ANIMCMD_JUMP(0)
+};
+
+static const union AnimCmd sAnim_AltFaceWest[] =
+{
+    ANIMCMD_FRAME(4, 32),
+    ANIMCMD_JUMP(0)
+};
+
+static const union AnimCmd sAnim_AltFaceEast[] =
+{
+    ANIMCMD_FRAME(4, 32, .hFlip = TRUE),
+    ANIMCMD_JUMP(0)
+};
+
 static const union AnimCmd sAnim_GetOnOffSurfBlobSouth[] =
 {
-    ANIMCMD_FRAME(9, 32),
-    ANIMCMD_JUMP(0),
+    ANIMCMD_FRAME(1, 32),
+    ANIMCMD_JUMP(0)
 };
 
 static const union AnimCmd sAnim_GetOnOffSurfBlobNorth[] =
 {
-    ANIMCMD_FRAME(10, 32),
-    ANIMCMD_JUMP(0),
+    ANIMCMD_FRAME(3, 32),
+    ANIMCMD_JUMP(0)
 };
 
 static const union AnimCmd sAnim_GetOnOffSurfBlobWest[] =
 {
-    ANIMCMD_FRAME(11, 32),
-    ANIMCMD_JUMP(0),
+    ANIMCMD_FRAME(5, 32),
+    ANIMCMD_JUMP(0)
 };
 
 static const union AnimCmd sAnim_GetOnOffSurfBlobEast[] =
 {
-    ANIMCMD_FRAME(11, 32, .hFlip = TRUE),
-    ANIMCMD_JUMP(0),
+    ANIMCMD_FRAME(5, 32, .hFlip = TRUE),
+    ANIMCMD_JUMP(0)
 };
 
 static const union AnimCmd sAnim_BunnyHopBackWheelSouth[] =
@@ -1505,26 +1529,26 @@ static const union AnimCmd *const sAnimTable_AcroBike[] = {
 };
 
 static const union AnimCmd *const sAnimTable_Surfing[] = {
-    [ANIM_STD_FACE_SOUTH] = sAnim_FaceSouth,
-    [ANIM_STD_FACE_NORTH] = sAnim_FaceNorth,
-    [ANIM_STD_FACE_WEST] = sAnim_FaceWest,
-    [ANIM_STD_FACE_EAST] = sAnim_FaceEast,
-    [ANIM_STD_GO_SOUTH] = sAnim_GoSouth,
-    [ANIM_STD_GO_NORTH] = sAnim_GoNorth,
-    [ANIM_STD_GO_WEST] = sAnim_GoWest,
-    [ANIM_STD_GO_EAST] = sAnim_GoEast,
-    [ANIM_STD_GO_FAST_SOUTH] = sAnim_GoFastSouth,
-    [ANIM_STD_GO_FAST_NORTH] = sAnim_GoFastNorth,
-    [ANIM_STD_GO_FAST_WEST] = sAnim_GoFastWest,
-    [ANIM_STD_GO_FAST_EAST] = sAnim_GoFastEast,
-    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_GoFasterSouth,
-    [ANIM_STD_GO_FASTER_NORTH] = sAnim_GoFasterNorth,
-    [ANIM_STD_GO_FASTER_WEST] = sAnim_GoFasterWest,
-    [ANIM_STD_GO_FASTER_EAST] = sAnim_GoFasterEast,
-    [ANIM_STD_GO_FASTEST_SOUTH] = sAnim_GoFastestSouth,
-    [ANIM_STD_GO_FASTEST_NORTH] = sAnim_GoFastestNorth,
-    [ANIM_STD_GO_FASTEST_WEST] = sAnim_GoFastestWest,
-    [ANIM_STD_GO_FASTEST_EAST] = sAnim_GoFastestEast,
+    [ANIM_STD_FACE_SOUTH] = sAnim_AltFaceSouth,
+    [ANIM_STD_FACE_NORTH] = sAnim_AltFaceNorth,
+    [ANIM_STD_FACE_WEST] = sAnim_AltFaceWest,
+    [ANIM_STD_FACE_EAST] = sAnim_AltFaceEast,
+    [ANIM_STD_GO_SOUTH] = sAnim_AltFaceSouth,
+    [ANIM_STD_GO_NORTH] = sAnim_AltFaceNorth,
+    [ANIM_STD_GO_WEST] = sAnim_AltFaceWest,
+    [ANIM_STD_GO_EAST] = sAnim_AltFaceEast,
+    [ANIM_STD_GO_FAST_SOUTH] = sAnim_AltFaceSouth,
+    [ANIM_STD_GO_FAST_NORTH] = sAnim_AltFaceNorth,
+    [ANIM_STD_GO_FAST_WEST] = sAnim_AltFaceWest,
+    [ANIM_STD_GO_FAST_EAST] = sAnim_AltFaceEast,
+    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_AltFaceSouth,
+    [ANIM_STD_GO_FASTER_NORTH] = sAnim_AltFaceNorth,
+    [ANIM_STD_GO_FASTER_WEST] = sAnim_AltFaceWest,
+    [ANIM_STD_GO_FASTER_EAST] = sAnim_AltFaceEast,
+    [ANIM_STD_GO_FASTEST_SOUTH] = sAnim_AltFaceSouth,
+    [ANIM_STD_GO_FASTEST_NORTH] = sAnim_AltFaceNorth,
+    [ANIM_STD_GO_FASTEST_WEST] = sAnim_AltFaceWest,
+    [ANIM_STD_GO_FASTEST_EAST] = sAnim_AltFaceEast,
     [ANIM_GET_ON_OFF_POKEMON_SOUTH] = sAnim_GetOnOffSurfBlobSouth,
     [ANIM_GET_ON_OFF_POKEMON_NORTH] = sAnim_GetOnOffSurfBlobNorth,
     [ANIM_GET_ON_OFF_POKEMON_WEST] = sAnim_GetOnOffSurfBlobWest,
