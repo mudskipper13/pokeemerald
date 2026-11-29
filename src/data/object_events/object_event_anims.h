@@ -835,6 +835,38 @@ static const union AnimCmd sAnim_GetOnOffSurfBlobEast[] =
     ANIMCMD_JUMP(0)
 };
 
+static const union AnimCmd sAnim_WateringSouth[] =
+{
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_FRAME(1, 8),
+    ANIMCMD_LOOP(10),
+    ANIMCMD_END
+};
+
+static const union AnimCmd sAnim_WateringNorth[] =
+{
+    ANIMCMD_FRAME(2, 8),
+    ANIMCMD_FRAME(3, 8),
+    ANIMCMD_LOOP(10),
+    ANIMCMD_END
+};
+
+static const union AnimCmd sAnim_WateringWest[] =
+{
+    ANIMCMD_FRAME(4, 8),
+    ANIMCMD_FRAME(5, 8),
+    ANIMCMD_LOOP(10),
+    ANIMCMD_END
+};
+
+static const union AnimCmd sAnim_WateringEast[] =
+{
+    ANIMCMD_FRAME(4, 8, .hFlip = TRUE),
+    ANIMCMD_FRAME(5, 8, .hFlip = TRUE),
+    ANIMCMD_LOOP(10),
+    ANIMCMD_END
+};
+
 static const union AnimCmd sAnim_BunnyHopBackWheelSouth[] =
 {
     ANIMCMD_FRAME(9, 4),
@@ -1576,6 +1608,14 @@ static const union AnimCmd *const sAnimTable_Stationary[] = {
     [ANIM_STD_GO_FASTEST_NORTH] = sAnim_FaceNorth,
     [ANIM_STD_GO_FASTEST_WEST] = sAnim_FaceWest,
     [ANIM_STD_GO_FASTEST_EAST] = sAnim_FaceEast,
+};
+
+static const union AnimCmd *const sAnimTable_Watering[] =
+{
+    [ANIM_STD_FACE_SOUTH] = sAnim_WateringSouth,
+    [ANIM_STD_FACE_NORTH] = sAnim_WateringNorth,
+    [ANIM_STD_FACE_WEST] = sAnim_WateringWest,
+    [ANIM_STD_FACE_EAST] = sAnim_WateringEast,
 };
 
 static const union AnimCmd *const sAnimTable_Nurse[] = {
